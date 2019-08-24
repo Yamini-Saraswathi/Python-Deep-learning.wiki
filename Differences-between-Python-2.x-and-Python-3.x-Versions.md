@@ -5,6 +5,8 @@ Important differences between Python 2.x and Python 3.x
      ex : 5/2 = 2
  Whereas in Python 3.x, it results in a float value 
 .    ex : 5/2 = 2.5
+
+
 2. Print function
   Python 2.x : print"Hello world"
   Python 3.x : print("Hello World") -- Parenthesis are mandatory in Python 3.x. 
